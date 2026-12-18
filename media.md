@@ -8,6 +8,9 @@ The following features and interviews highlight how my research has contributed 
 
 ### Featured Articles
 
+[Crypto ban for political fundraising allows clean paper trail, but may not stop foreign donations, say experts](https://www.hilltimes.com/2026/07/13/crypto-ban-for-political-fundraising-allows-clean-paper-trail-but-may-not-stop-foreign-donations-say-experts/511315/). 13 July 2026.
+- Quoted in an article published in The Hill Times.
+
 [Canada lags behind as world leaders move towards stablecoin](https://cfotech.ca/story/canada-lags-behind-as-world-leaders-move-towards-stablecoin). 3 September 2025.
 - Quoted in an article published on TechDay Canada, Canada's technology news network.
 
