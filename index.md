@@ -26,26 +26,13 @@ order: 1
 
 <img src="Image.png" alt="Anwar Sheluchin" class="profile-img">
 
-I am currently pursuing a Ph.D. in political science at McMaster University. My research interests broadly include Canadian and comparative politics, elections, public opinion, financial governance and digital currencies. My doctoral research involves investigating the institutional and political dynamics of digital currency adoption.
+I recently completed my Ph.D. in political science at McMaster University. My research interests broadly include Canadian and comparative politics, elections, public opinion, and emerging technologies. My dissertation focused on how political attitudes form in response to emerging policies. Specifically, how do citizens form opinions about emerging technologies such as cryptocurrency, artificial intelligence, gene editing and brain-computer interfaces when the usual shortcuts, like knowing where their party stands, aren't available?
 
-I hold the position of Doctoral Fellow at McMaster University’s Digital Society Lab, where I am actively engaged in research at the intersection of technology, politics and finance. Within this research environment, I lead several projects that examine public attitudes toward digital currencies. I am also a 2025-2026 fellow with the Consortium on Analytics for Data-Driven Decision-Making (CAnD3).
+I am a collaborator with McMaster University’s Digital Society Lab, where I actively research at the intersection of technology, politics, and finance. In this research environment, I lead several projects examining public attitudes toward digital currencies. 
 
 ### Affiliations
 
-*   **Ph.D. Candidate**, Political Science, McMaster University
-*   **Doctoral Fellow (2020-Present)**, Digital Society Lab
-*   **Doctoral Fellow (2025-2026)**, Consortium on Analytics for Data-Driven Decision-Making (CAnD3)
-
-### Learning Goals
-
-As a CAnD3 Doctoral Fellow, I've structured my fellowship around four learning goals that reflect both my academic development and my commitment to producing research that reaches beyond the university.
-
-1. Deepen my theoretical and methodological expertise through rigorous research, ongoing scholarly engagement and collaborative projects.
-2. Strengthen and expand my technical skill set — particularly in data analysis and visualization — and apply these skills to solve complex, real-world problems.
-3. Improve my ability to communicate research insights to diverse audiences through publications, presentations and digital platforms.
-4. Pursue opportunities to translate academic research into practical solutions that benefit communities, organizations or industry partners.
-
-The projects, publications and media featured in this portfolio each connect back to one or more of these goals. I've included reflections alongside each project to make those connections explicit and to document what I've learned along the way.
+*   **Postdoctoral Fellow**, Political Science, McMaster University
 
 ### Professional Profiles
 
